@@ -1,17 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\",
+  "WorkspaceRootPath": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{3B3B575B-5251-9595-CC57-C425EE8C35F0}|test\\test.vcxproj|C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\test\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B3B575B-5251-9595-CC57-C425EE8C35F0}|test\\test.vcxproj|solutionrelative:test\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|solutionrelative:\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|solutionrelative:\u041B\u0420 12.2 B\\Students.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{10131F86-DBC4-4205-BA8C-875C50EDCB36}|\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.vcxproj|solutionrelative:\u041B\u0420 12.2 B\\Students.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -22,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,39 +34,52 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "test.cpp",
+              "DocumentMoniker": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\test\\test.cpp",
+              "RelativeDocumentMoniker": "test\\test.cpp",
+              "ToolTip": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\test\\test.cpp",
+              "RelativeToolTip": "test\\test.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T20:11:00.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Students.cpp",
-              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.cpp",
+              "DocumentMoniker": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.cpp",
               "RelativeDocumentMoniker": "\u041B\u0420 12.2 B\\Students.cpp",
-              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.cpp",
+              "ToolTip": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.cpp",
               "RelativeToolTip": "\u041B\u0420 12.2 B\\Students.cpp",
-              "ViewState": "AgIAAKsAAAAAAAAAAAAQwM0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAowM8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-05T23:16:22.168Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Students.h",
-              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.h",
+              "DocumentMoniker": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.h",
               "RelativeDocumentMoniker": "\u041B\u0420 12.2 B\\Students.h",
-              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.h",
+              "ToolTip": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\Students.h",
               "RelativeToolTip": "\u041B\u0420 12.2 B\\Students.h",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAQwCsAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwC0AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-12-05T23:16:04.709Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "\u041B\u0420 12.2 B.cpp",
-              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp",
+              "DocumentMoniker": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp",
               "RelativeDocumentMoniker": "\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp",
-              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F \u041B\u041D\u041F\u0423\\\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0456\u0437\u0430\u0446\u0456\u044F\\Visual Studio Projects\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp",
+              "ToolTip": "C:\\Users\\potsi\\source\\repos\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp",
               "RelativeToolTip": "\u041B\u0420 12.2 B\\\u041B\u0420 12.2 B.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAQwDEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-05T23:15:52.321Z",
               "EditorCaption": ""

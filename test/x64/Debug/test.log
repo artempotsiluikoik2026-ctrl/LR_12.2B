@@ -1,0 +1,10 @@
+﻿  test.cpp
+C:\Users\potsi\source\repos\ЛР 12.2 B\test\test.cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/test.cpp')
+      C:\Users\potsi\source\repos\ЛР 12.2 B\test\test.cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      C:\Users\potsi\source\repos\ЛР 12.2 B\test\test.cpp(2,1):
+      use of precompiled header
+  
+     Creating library C:\Users\potsi\source\repos\ЛР 12.2 B\x64\Debug\test.lib and object C:\Users\potsi\source\repos\ЛР 12.2 B\x64\Debug\test.exp
+  test.vcxproj -> C:\Users\potsi\source\repos\ЛР 12.2 B\x64\Debug\test.dll
