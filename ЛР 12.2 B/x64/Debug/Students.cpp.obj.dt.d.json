@@ -1,7 +1,7 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "d:\\навчання лнпу\\алгоритмізація\\visual studio projects\\лр 12.2 b\\лр 12.2 b\\students.cpp",
+        "Source": "c:\\users\\potsi\\source\\repos\\лр 12.2 b\\лр 12.2 b\\students.cpp",
         "ProvidedModule": "",
         "Includes": [
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iostream",
@@ -133,7 +133,7 @@
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iomanip",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\xlocmon",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\xloctime",
-            "d:\\навчання лнпу\\алгоритмізація\\visual studio projects\\лр 12.2 b\\лр 12.2 b\\students.h"
+            "c:\\users\\potsi\\source\\repos\\лр 12.2 b\\лр 12.2 b\\students.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
